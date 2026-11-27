@@ -34,7 +34,6 @@ I enjoy transforming complex engineering systems into structured, optimized, and
 
 - 📚 Deepening my knowledge in Machine Learning
 - 🧠 Applying AI to chemical process systems
-- 🔁 Building consistently through my **100 Days of Code Challenge**
 - 🏗 Designing intelligent and optimized engineering systems
 
 ---
